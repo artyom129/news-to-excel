@@ -2,7 +2,7 @@
 
 [English](README.md) | [Русский](README.ru.md) | **Қазақша**
 
-![нұсқа](https://img.shields.io/badge/нұсқа-3.3.0-0c6b47) ![Windows 10 және 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0c4634) ![Rust](https://img.shields.io/badge/Rust-1.101-8a5a3c)
+![нұсқа](https://img.shields.io/badge/нұсқа-3.4.0-0c6b47) ![Windows 10 және 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0c4634) ![Rust](https://img.shields.io/badge/Rust-1.101-8a5a3c)
 
 Жаңалықтарды қолмен жинайтындарға арналған Windows бағдарламасы. Ол жұмыс чатындағы хабарламаларды Excel бағандарына бөледі және жаңалықты қайта басқан сайттарды табады. Терезе орыс немесе ағылшын тілінде, ашық немесе қараңғы түсте.
 
@@ -44,6 +44,15 @@ flowchart LR
 ## Не жаңалық
 
 <details open>
+<summary><b>v3.4</b></summary>
+
+- Мақала мекенжайлары сайттардың өзінен және Bing арқылы табылады, сондықтан іздеу Google-ге аз тәуелді
+- Google күте тұруды сұраса да, қайта басылымдар табылады
+- Дереккөз тек мәзірінде немесе беттің төменгі жазуында аталған сайттар қайта басылым деп саналмайды
+
+</details>
+
+<details>
 <summary><b>v3.3</b></summary>
 
 - Баптаулар бөлек қойындыда

@@ -2,7 +2,7 @@
 
 **English** | [Русский](README.ru.md) | [Қазақша](README.kk.md)
 
-![version](https://img.shields.io/badge/version-3.3.0-0c6b47) ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0c4634) ![Rust](https://img.shields.io/badge/Rust-1.101-8a5a3c)
+![version](https://img.shields.io/badge/version-3.4.0-0c6b47) ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0c4634) ![Rust](https://img.shields.io/badge/Rust-1.101-8a5a3c)
 
 A Windows program for people who collect news by hand. It turns messages from a work chat into rows of an Excel table and finds the sites that reprinted a story. The window is in Russian or English, light or dark.
 
@@ -44,6 +44,15 @@ The release file is an update for people who already have the program. It needs 
 ## What's new
 
 <details open>
+<summary><b>v3.4</b></summary>
+
+- Article addresses are found on the sites themselves and in Bing, so the search depends less on Google
+- Reprints are still found when Google asks to wait
+- Sites that only name the source in the menu or at the bottom of every page are no longer taken for reprints
+
+</details>
+
+<details>
 <summary><b>v3.3</b></summary>
 
 - Settings have their own tab

@@ -2,7 +2,7 @@
 
 [English](README.md) | **Русский** | [Қазақша](README.kk.md)
 
-![версия](https://img.shields.io/badge/версия-3.3.0-0c6b47) ![Windows 10 и 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0c4634) ![Rust](https://img.shields.io/badge/Rust-1.101-8a5a3c)
+![версия](https://img.shields.io/badge/версия-3.4.0-0c6b47) ![Windows 10 и 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0c4634) ![Rust](https://img.shields.io/badge/Rust-1.101-8a5a3c)
 
 Программа для Windows для тех, кто собирает новости вручную. Она раскладывает сообщения из рабочего чата по столбцам Excel и находит сайты, которые перепечатали новость. Окно на русском или английском, светлое или тёмное.
 
@@ -44,6 +44,15 @@ flowchart LR
 ## Что нового
 
 <details open>
+<summary><b>v3.4</b></summary>
+
+- Адреса статей находятся на самих сайтах и в Bing, поэтому поиск меньше зависит от Google
+- Перепечатки находятся и тогда, когда Google просит подождать
+- Сайты, где источник назван только в меню или в подписи внизу страницы, не путаются с перепечатками
+
+</details>
+
+<details>
 <summary><b>v3.3</b></summary>
 
 - Настройки на отдельной вкладке
